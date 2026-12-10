@@ -1,0 +1,5 @@
+# dataset (download separately, see README)
+GTSRB/
+# large result files (re-created by `main`)
+*.mat
+*.asv
